@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi there, I'm Oussama Akroud! 👋
 
-<!--
-**Oussama-a-kroud/Oussama-a-kroud** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Full-Stack Web Developer passionate about building modern, responsive, and user-friendly applications. 
 
-Here are some ideas to get you started:
+### 🛠️ Technologies & Tools
+* **Frontend:** React, JavaScript, HTML5, CSS3, Bootstrap, Tailwind
+* **Backend:** Node.js, Laravel, PHP
+* **Tools:** Git, GitHub, VS Code
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Check out my work
+* 🌐 **Portfolio:** [oussamaakroud.com](https://oussamaakroud.com)
+* 💻 Currently working on e-commerce solutions and interactive web apps.
+
+### 📫 How to reach me
+* **Email:** Akroudoussama778@gmail.com
+* **LinkedIn:** www.linkedin.com/in/oussama-akroud
+
+
+
+---
+⭐️ *From Agadir, Morocco*
